@@ -1,0 +1,14 @@
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Credenciais e configurações locais (nunca versionar)
+.env
+*.wallet
+wallet/
+
+# Arquivos do sistema
+Thumbs.db
+desktop.ini
+.DS_Store
